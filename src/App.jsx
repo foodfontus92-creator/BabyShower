@@ -557,8 +557,7 @@ dateText: 'Viernes 29 de Enero, 2027',
         {activeTab === 'guest' ? (
           <div className="space-y-10">
             {isAdmin && (
-{/* SIMULADOR RÁPIDO EN CABECERA PARA PROBAR NOMBRES */}
-            <div className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-sky-500/20 bg-slate-900/60 px-4 py-2.5 text-xs backdrop-blur-md">
+<div className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-sky-500/20 bg-slate-900/60 px-4 py-2.5 text-xs backdrop-blur-md">
               <span className="text-slate-400">
                 Simulando pase para: <strong className="text-sky-300">{guestName}</strong>
               </span>
@@ -986,5 +985,6 @@ dateText: 'Viernes 29 de Enero, 2027',
     </div>
   );
 }
+
 
 
