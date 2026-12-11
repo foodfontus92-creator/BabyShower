@@ -556,7 +556,8 @@ dateText: 'Viernes 29 de Enero, 2027',
       <main className="relative z-20 mx-auto max-w-5xl px-4 py-8 md:py-12">
         {activeTab === 'guest' ? (
           <div className="space-y-10">
-            {/* SIMULADOR RÁPIDO EN CABECERA PARA PROBAR NOMBRES */}
+            {isAdmin && (
+{/* SIMULADOR RÁPIDO EN CABECERA PARA PROBAR NOMBRES */}
             <div className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-sky-500/20 bg-slate-900/60 px-4 py-2.5 text-xs backdrop-blur-md">
               <span className="text-slate-400">
                 Simulando pase para: <strong className="text-sky-300">{guestName}</strong>
@@ -569,6 +570,7 @@ dateText: 'Viernes 29 de Enero, 2027',
                 className="rounded-lg border border-sky-500/30 bg-slate-950/80 px-3 py-1 text-xs text-white focus:border-sky-400 focus:outline-none"
               />
             </div>
+)}
 
             {/* PASE VIP DIGITAL 3D */}
             <section className="flex flex-col items-center">
@@ -984,4 +986,5 @@ dateText: 'Viernes 29 de Enero, 2027',
     </div>
   );
 }
+
 
