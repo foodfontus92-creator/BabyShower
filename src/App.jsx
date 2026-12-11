@@ -333,6 +333,7 @@ function downloadVipPassPNG(guestName, eventData) {
 }
 
 export default function App() {
+  const isAdmin = new URLSearchParams(window.location.search).get('admin') === '2027';
   const [activeTab, setActiveTab] = useState('guest');
   const [isUnlocked, setIsUnlocked] = useState(false);
   const [soundOn, setSoundOn] = useState(false);
@@ -511,7 +512,8 @@ dateText: 'Viernes 29 de Enero, 2027',
           </div>
 
           <div className="flex items-center gap-2">
-            <div className="flex rounded-xl border border-sky-500/20 bg-slate-900/80 p-1">
+            {isAdmin && (
+<div className="flex rounded-xl border border-sky-500/20 bg-slate-900/80 p-1">
               <button
                 onClick={() => setActiveTab('guest')}
                 className={`rounded-lg px-3 py-1.5 text-xs font-semibold transition ${
@@ -533,6 +535,7 @@ dateText: 'Viernes 29 de Enero, 2027',
                 Panel Anfitrión
               </button>
             </div>
+)}
 
             <button
               onClick={() => setSoundOn(sound.toggle())}
@@ -981,3 +984,4 @@ dateText: 'Viernes 29 de Enero, 2027',
     </div>
   );
 }
+
